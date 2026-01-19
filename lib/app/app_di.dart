@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:flutter_application/app/app_config.dart';
 import 'package:flutter_application/core/observability/analytics/analytics_service.dart';
 import 'package:flutter_application/core/observability/analytics/example_analytics_service.dart';
